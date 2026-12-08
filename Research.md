@@ -5,6 +5,6 @@ title: Research
 
 ### [Honors Thesis](https://digitalrepository.berry.edu/Documents/Detail/speeding-cars-and-traffic-lights-a-stochastic-model-of-the-time-benefit-of-speeding-on-roads-with-traffic-lights/8936)
 
-### [Adjacency Graphs of Planar Tangles](/assets/MAA_Section_Meeting_Tangle_Presentation) 
+### [Adjacency Graphs of Planar Tangles](/assets/MAA_Section_Meeting_Tangle_Presentation.pdf) 
 
 
