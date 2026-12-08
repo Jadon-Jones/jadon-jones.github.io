@@ -3,12 +3,8 @@ title: Research
 ---
 ## Research
 
-### Honors Thesis
+### [Honors Thesis](https://digitalrepository.berry.edu/Documents/Detail/speeding-cars-and-traffic-lights-a-stochastic-model-of-the-time-benefit-of-speeding-on-roads-with-traffic-lights/8936)
 
 ### Adjacency Graphs of Planar Tangles 
-
-### SAA Scheduling Project
-
-### Strangles Network Based Modeling
 
 
